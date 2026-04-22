@@ -1,0 +1,160 @@
+.tutor-profile {
+  background: var(--bg-light);
+  padding: 2rem 0;
+}
+
+.tutor-header {
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+  padding: 0 2rem;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: var(--transition);
+}
+
+.back-btn:hover {
+  background: var(--bg-light);
+}
+
+.tutor-profile-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: grid;
+  gap: 2rem;
+}
+
+.tutor-main {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.tutor-avatar-large {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: var(--primary-gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.tutor-info {
+  flex: 1;
+}
+
+.tutor-name-large {
+  font-size: 2.5rem;
+  margin: 0 0 0.5rem;
+  color: var(--text-dark);
+}
+
+.tutor-subjects-large {
+  font-size: 1.2rem;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.tutor-city {
+  font-size: 1.1rem;
+  color: var(--text-light);
+}
+
+.tutor-actions {
+  text-align: center;
+}
+
+.book-large-btn {
+  padding: 1rem 2rem;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1.2rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+  min-width: 250px;
+}
+
+.book-large-btn:hover:not(:disabled) {
+  background: #2980b9;
+  transform: translateY(-2px);
+}
+
+.book-large-btn:disabled {
+  background: #bdc3c7;
+  cursor: not-allowed;
+}
+
+.tutor-details {
+  background: white;
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+}
+
+.tutor-bio-large {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--text-dark);
+  margin-bottom: 2rem;
+}
+
+.tutor-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.tutor-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-dark);
+}
+
+.tutor-item svg {
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.loading {
+  text-align: center;
+  padding: 4rem;
+  font-size: 1.2rem;
+  color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+  .tutor-main {
+    grid-template-columns: 80px 1fr;
+  }
+  
+  .tutor-avatar-large {
+    width: 80px;
+    height: 80px;
+    font-size: 1.8rem;
+  }
+  
+  .tutor-name-large {
+    font-size: 2rem;
+  }
+}
+
